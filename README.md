@@ -1,18 +1,37 @@
-# React + Vite
+# AWS Amplify React Deployment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A hands-on project where I configured **AWS IAM**, **CLI**, and **Amplify** to deploy a React web app end-to-end.  
+This project demonstrates how to securely configure, deploy, and manage a web app on AWS.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Steps Covered
 
-## React Compiler
+- Secured AWS environment via **IAM Identity Center**
+- Configured **AWS CLI** for local development
+- Set up an AWS profile and permission set for **Amplify**
+- Built a React app using Vite
+- Deployed and hosted it on **AWS Amplify**
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## Tech Stack
+- **Frontend:** React
+- **Cloud Services:** AWS Amplify, IAM, CLI
+- **Other Tools:** Vite, GitHub
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+##  Outcome
+Completed a full AWS cloud setup and deployment pipeline — from account configuration to live hosting.
+
+---
+
+## 🔗 Live Demo
+[View Deployment](#)
+
+---
+
+##  Author
+**Edwin** — IT Student & AWS Certified Cloud Practitioner  
+Exploring Cloud Architecture, Security, and Fullstack Development.
