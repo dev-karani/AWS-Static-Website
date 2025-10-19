@@ -68,7 +68,7 @@ export default function SetupJourney() {
           configuration to live hosting.
         </p>
 
-        <a href="#" style={button}>
+        <a href="https://main.d13j55btknyco1.amplifyapp.com/" style={button}>
           View Deployment →
         </a>
       </div>

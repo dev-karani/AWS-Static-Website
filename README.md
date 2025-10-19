@@ -28,7 +28,7 @@ Completed a full AWS cloud setup and deployment pipeline — from account config
 ---
 
 ## 🔗 Live Demo
-[View Deployment](#)
+[https://main.d13j55btknyco1.amplifyapp.com/](#https://main.d13j55btknyco1.amplifyapp.com/)
 
 ---
 
